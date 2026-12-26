@@ -1,0 +1,54 @@
+// Name: Christian Amponsah
+// Student ID: 22483838
+// Question: 2 - Inheritance
+
+public class Vehicle {
+
+    // Private fields
+    private final String registrationNumber;
+    private final int capacity;
+
+    // Protected field
+    protected double baseFare;
+
+    // Constant rate per kilometre
+    public static final double RATE_PER_KM = 1.50;
+
+
+    // Constructor
+    public Vehicle(String registrationNumber, int capacity, double baseFare) {
+
+        this.registrationNumber = registrationNumber;
+        this.capacity = capacity;
+        this.baseFare = baseFare;
+    }
+
+
+    // Calculate fare
+    public double calculateFare(double km) {
+
+        return baseFare + RATE_PER_KM * km;
+    }
+
+
+    // Getter for registration number
+    public final String getRegistrationNumber() {
+
+        return registrationNumber;
+    }
+
+
+    // Getter for capacity
+    public int getCapacity() {
+
+        return capacity;
+    }
+
+
+    // Get vehicle details
+    public String getDetails() {
+
+        return "Reg: " + registrationNumber
+                + " | Capacity: " + capacity;
+    }
+}
